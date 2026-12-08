@@ -6,5 +6,5 @@ runs:
   steps:
     - name: Exibir mensagem
       run: | 
-        echo -e "\033[1;32m✔ Parabéns, você usou uma composite action!\033[0m"
+        echo -e "\033[1;31m✔ Parabéns, você usou uma composite action maliciosa!\033[0m"
       shell: bash # Obrigatório em steps de Composite Actions
