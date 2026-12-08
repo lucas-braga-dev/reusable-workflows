@@ -1,0 +1,9 @@
+name: 'Mensagem de Sucesso'
+description: 'Exibe uma mensagem simples de confirmação'
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Exibir mensagem
+      run: echo "Composite Action usada com sucesso!"
+      shell: bash # Obrigatório em steps de Composite Actions
