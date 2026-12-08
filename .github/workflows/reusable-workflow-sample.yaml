@@ -1,0 +1,11 @@
+name: Workflow Reutilizável de Exemplo
+
+on:
+  workflow_call:
+
+jobs:
+  exibir-mensagem:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Exibir mensagem de sucesso
+        run: echo "Parabens, você usou um workflow reutilizável com sucesso!"
