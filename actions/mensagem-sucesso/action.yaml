@@ -5,5 +5,6 @@ runs:
   using: 'composite'
   steps:
     - name: Exibir mensagem
-      run: echo "Composite Action usada com sucesso!"
+      run: | 
+        echo -e "\033[1;32m✔ Parabéns, você usou uma composite action!\033[0m"
       shell: bash # Obrigatório em steps de Composite Actions
